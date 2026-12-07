@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2e9">
+  <meta name="description" content="Portofolio Nayla Nur Amalia — Informatics Engineering Student & Aspiring IT Project Manager.">
+  <title>Nayla Nur Amalia — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated Grain Texture Overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Top Scroll Progress Indicator (GSAP ScrollTrigger) -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand magnetic-btn" href="#home" aria-label="Nayla home">
+      <span class="brand-mark">N.</span>
+      <span>NAYLA NUR AMALIA</span>
+    </a>
+    <button class="menu-toggle" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="#about" class="nav-item">About</a>
+      <a href="#work" class="nav-item">Projects</a>
+      <a href="#experience" class="nav-item">Experience</a>
+      <a href="#certificates" class="nav-item">Certificates</a>
+      <a href="#contact" class="nav-contact magnetic-btn">Let’s talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <!-- Vanta.js Interactive WebGL Background -->
+      <div id="vanta-hero-bg" class="vanta-bg" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <p class="eyebrow hero-anim">
+          <span class="live-dot"></span>
+          <span>ASPIRING IT PROJECT MANAGER · OPEN TO COLLABORATION</span>
+        </p>
+        <h1 class="hero-anim">
+          Turning ideas<br>into <em id="rn-meaningful">meaningful</em><br>digital solutions<span class="accent-dot">.</span>
+        </h1>
+        <p class="hero-intro hero-anim">
+          Halo, saya <strong id="rn-name">Nayla Nur Amalia</strong> — mahasiswa Teknik Informatika yang tertarik pada teknologi, kolaborasi tim, dan pengelolaan proyek IT.
+        </p>
+        <div class="hero-actions hero-anim">
+          <a class="button button-dark magnetic-btn" href="#work">
+            <span>Explore my work</span>
+            <span class="btn-icon">↘</span>
+          </a>
+          <a class="text-link micro-link" href="#about">More about me <span>↓</span></a>
+        </div>
+        <div class="hero-meta hero-anim">
+          <span>INFORMATICS ENGINEERING</span>
+          <span>UNIVERSITAS PARAMADINA · 2024—NOW</span>
+        </div>
+      </div>
+
+      <div class="hero-visual hero-anim">
+        <div class="portrait-backdrop glass-surface"></div>
+        <div class="portrait-orbit orbit-one"></div>
+        <div class="portrait-orbit orbit-two"></div>
+
+        <!-- Skeleton Shimmer Wrapper for Portrait -->
+        <div class="skeleton-wrap portrait-skeleton-wrap">
+          <img class="portrait" src="assets/nayla.webp" alt="Foto Nayla Nur Amalia" decoding="async">
+        </div>
+
+        <!-- Glassmorphism Floating Sticker + Lottie Sparkle -->
+        <div class="portrait-sticker glass-card-dark" id="heroSticker">
+          <div id="lottie-sparkle" class="lottie-icon" aria-hidden="true"></div>
+          <small>CREATIVE MIND<br>TECH ENTHUSIAST</small>
+        </div>
+
+        <div class="vertical-note">PORTFOLIO · 2026</div>
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="Scroll ke bagian About">
+        <div id="lottie-scroll" class="lottie-scroll-icon" aria-hidden="true"></div>
+        <span>SCROLL TO DISCOVER</span>
+      </a>
+    </section>
+
+    <section class="intro-strip" aria-label="Ticker">
+      <div class="marquee-track">
+        <p>
+          CURIOUS BY NATURE <b>✳</b> COLLABORATIVE BY CHOICE <b>✳</b> ALWAYS LEARNING <b>✳</b> BUILDING WITH PURPOSE <b>✳</b>
+          CURIOUS BY NATURE <b>✳</b> COLLABORATIVE BY CHOICE <b>✳</b> ALWAYS LEARNING <b>✳</b> BUILDING WITH PURPOSE <b>✳</b>
+        </p>
+      </div>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="section-kicker gs-reveal"><span>01 / ABOUT ME</span><span class="kicker-line"></span></div>
+      <div class="about-grid">
+        <div class="gs-reveal">
+          <h2>More than just<br><em id="rn-writing-code">writing code.</em></h2>
+          <p class="about-lead">Bagi saya, pengembangan teknologi bukan hanya tentang kemampuan teknis, tetapi juga bagaimana sebuah solusi dapat menjawab kebutuhan dan memberikan manfaat bagi orang lain.</p>
+        </div>
+        <div class="about-body gs-reveal">
+          <p>Halo! Saya Nayla Nur Amalia, mahasiswa Teknik Informatika di Universitas Paramadina yang memiliki ketertarikan pada teknologi informasi, khususnya pengelolaan proyek teknologi.</p>
+          <p>Selama perkuliahan, saya terlibat dalam berbagai project akademik, mulai dari pengembangan aplikasi, website, hingga Internet of Things (IoT). Saya juga mendapatkan pengalaman dalam kegiatan organisasi, public relations, pengabdian masyarakat, dan mentoring.</p>
+          <p>Saya menikmati proses belajar, bekerja sama dalam tim, serta mengembangkan kemampuan komunikasi dan koordinasi untuk membawa ide menjadi solusi nyata.</p>
+
+          <!-- Glassmorphism Education Card -->
+          <div class="education-card glass-panel hover-lift">
+            <span class="mini-label">EDUCATION</span>
+            <div>
+              <strong>Universitas Paramadina</strong>
+              <span>Bachelor of Informatics Engineering · 2024 — Present</span>
+            </div>
+            <strong class="gpa"><span id="rn-gpa">3.87</span> <small>/ 4.00 GPA</small></strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section-wrap">
+      <div class="section-kicker gs-reveal"><span>02 / WHAT I BRING</span><span class="kicker-line"></span></div>
+      <div class="skills-heading gs-reveal">
+        <h2>Skills & <em>tools.</em></h2>
+        <p>Tools are part of the process.<br>Curiosity keeps me moving.</p>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card glass-panel hover-tilt gs-reveal">
+          <span class="skill-number">01 · TECHNICAL & TOOLS</span>
+          <h3>Technical Skills</h3>
+          <div class="skill-groups">
+            <div class="skill-group">
+              <span class="group-label">Programming & Web</span>
+              <div class="tag-list">
+                <span class="micro-pill">Python</span><span class="micro-pill">C++</span><span class="micro-pill">JavaScript</span><span class="micro-pill">PHP</span><span class="micro-pill">HTML & CSS</span><span class="micro-pill">Node.js</span><span class="micro-pill">Express.js</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <span class="group-label">Database & Dev Tools</span>
+              <div class="tag-list">
+                <span class="micro-pill">MySQL</span><span class="micro-pill">PostgreSQL</span><span class="micro-pill">DBeaver</span><span class="micro-pill">XAMPP</span><span class="micro-pill">Git & GitHub</span><span class="micro-pill">VS Code</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <span class="group-label">Design & Prototyping</span>
+              <div class="tag-list">
+                <span class="micro-pill">Figma</span><span class="micro-pill">Canva</span><span class="micro-pill">Draw.io</span><span class="micro-pill">UI/UX Design</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <span class="group-label">Data, AI & IoT</span>
+              <div class="tag-list">
+                <span class="micro-pill">Google Colab</span><span class="micro-pill">Jupyter Notebook</span><span class="micro-pill">Pandas</span><span class="micro-pill">Scikit-learn</span><span class="micro-pill">TensorFlow</span><span class="micro-pill">Machine Learning</span><span class="micro-pill">Deep Learning</span><span class="micro-pill">Arduino IDE</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-card skill-card-green glass-panel-dark hover-tilt gs-reveal">
+          <span class="skill-number">02 · INTERPERSONAL</span>
+          <h3>Professional Skills</h3>
+          <div class="soft-skills">
+            <span class="soft-item">Communication</span>
+            <span class="soft-item">Public Speaking</span>
+            <span class="soft-item">Leadership</span>
+            <span class="soft-item">Collaboration</span>
+            <span class="soft-item">Problem Solving</span>
+            <span class="soft-item">Adaptability</span>
+          </div>
+          <p class="skill-note">Berpengalaman mengoordinasikan dokumen sistem, presentasi tim, publikasi media sosial, serta pendampingan peserta & siswa.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="work section-wrap" id="work">
+      <div class="section-kicker gs-reveal"><span>03 / SELECTED WORK</span><span class="kicker-line"></span></div>
+      <div class="work-heading gs-reveal">
+        <div><h2>Projects &<br><em id="rn-experiments">experiments.</em></h2></div>
+        <p>Koleksi 10 proyek akademik — mulai dari pengembangan web & UI/UX, desain game, IoT, hingga riset dan kampanye digital. Klik kartu untuk melihat detail & galeri layar.</p>
+      </div>
+      <div class="filters gs-reveal" role="group" aria-label="Filter proyek">
+        <button class="filter active magnetic-btn" data-filter="all">All work <span>10</span></button>
+        <button class="filter magnetic-btn" data-filter="web">Web & UI/UX <span>05</span></button>
+        <button class="filter magnetic-btn" data-filter="iot">IoT & Systems <span>03</span></button>
+        <button class="filter magnetic-btn" data-filter="research">Research & Campaign <span>02</span></button>
+      </div>
+
+      <div class="project-grid" id="projectGrid">
+        <!-- 01 -->
+        <article class="project-card project-feature gs-reveal" data-category="web" data-project="mua">
+          <button class="project-open" aria-label="Detail Website MUA & Prototype Smart Suitcase">
+            <div class="project-image image-tall skeleton-wrap">
+              <img src="assets/mua-hero.webp" alt="Tampilan Website Nichanissa Makeup" loading="lazy">
+              <span class="image-index">01</span>
+              <span class="image-badge glass-badge">6 SCREENSHOTS</span>
+              <span class="image-arrow">↗</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-type">WEB DEVELOPMENT · DESIGN THINKING PROTOTYPE</span>
+                <h3>Website MUA & Smart Suitcase</h3>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <p>Mengembangkan website promosi jasa makeup artist (Nichanissa Makeup) serta merancang prototype fisik Smart Suitcase dalam proyek kelompok.</p>
+          </button>
+        </article>
+
+        <!-- 02 -->
+        <article class="project-card gs-reveal" data-category="web" data-project="parmafood">
+          <button class="project-open" aria-label="Detail ParmaFood Web Application">
+            <div class="project-image skeleton-wrap">
+              <img src="assets/parmafood-cover.webp" alt="Dokumentasi tim proyek ParmaFood" loading="lazy">
+              <span class="image-index">02</span>
+              <span class="image-badge glass-badge">9 SCREENSHOTS</span>
+              <span class="image-arrow">↗</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-type">UI/UX DESIGN · SYSTEM DOCUMENTATION</span>
+                <h3>ParmaFood Web Application</h3>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <p>Merancang antarmuka pembeli & penjual aplikasi pemesanan makanan kampus menggunakan Figma serta menyusun diagram dan dokumentasi sistem.</p>
+          </button>
+        </article>
+
+        <!-- 03 -->
+        <article class="project-card gs-reveal" data-category="web" data-project="suarakita">
+          <button class="project-open" aria-label="Detail SuaraKita UP!">
+            <div class="project-image skeleton-wrap">
+              <img src="assets/suarakita-cover.webp" alt="Presentasi Need Finding SuaraKita UP!" loading="lazy">
+              <span class="image-index">03</span>
+              <span class="image-badge glass-badge">5 SCREENSHOTS</span>
+              <span class="image-arrow">↗</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-type">UI/UX · NEED FINDING & PROTOTYPE</span>
+                <h3>SuaraKita UP! — Student Aspiration Platform</h3>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <p>Merancang prototype wadah aspirasi dan pengaduan mahasiswa (termasuk jalur khusus Satgas PPKPT) berbasis proses need finding dengan privasi terjaga.</p>
+          </button>
+        </article>
+
+        <!-- 04 -->
+        <article class="project-card gs-reveal" data-category="web" data-project="jiwa">
+          <button class="project-open" aria-label="Detail Redesign Aplikasi Jiwa+">
+            <div class="project-image skeleton-wrap">
+              <img src="assets/jiwa-cover.webp" alt="Cover Redesign Aplikasi Jiwa+ Janji Jiwa" loading="lazy">
+              <span class="image-index">04</span>
+              <span class="image-badge glass-badge">3 SCREENSHOTS</span>
+              <span class="image-arrow">↗</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-type">SYSTEM DESIGN · PROTOTYPE MODEL</span>
+                <h3>Redesign Aplikasi Jiwa+ — Janji Jiwa</h3>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <p>Merancang solusi pengembangan Jiwa+ dengan fitur auto-cancel 3 menit, validasi QR Code pickup, dan sistem rating dinamis untuk akurasi status pesanan.</p>
+          </button>
+        </article>
+
+        <!-- 05 -->
+        <article class="project-card gs-reveal" data-category="web" data-project="journey">
+          <button class="project-open" aria-label="Detail Journey Rush Game Design">
+            <div class="project-image skeleton-wrap">
+              <img src="assets/journey-cover.webp" alt="Tampilan Utama Game Journey Rush: From Village to City" loading="lazy">
+              <span class="image-index">05</span>
+              <span class="image-badge glass-badge">4 SCREENSHOTS</span>
+              <span class="image-arrow">↗</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-type">GAME DESIGN · GDD & CONCEPT</span>
+                <h3>Journey Rush: From Village to City</h3>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <p>Merancang konsep game Endless Runner berbalut narasi perjalanan kurir dari desa ke kota besar dengan 3 chapter, misi, dan variasi rintangan.</p>
+          </button>
+        </article>
+
+        <!-- 06 -->
+        <article class="project-card gs-reveal" data-category="iot" data-project="wearable">
+          <button class="project-open" aria-label="Detail Wearable IoT Health Monitoring">
+            <div class="project-image skeleton-wrap">
+              <img src="assets/wearable-cover.webp" alt="Smart Healthcare Wearable Monitoring Detak Jantung dan Saturasi Oksigen" loading="lazy">
+              <span class="image-index">06</span>
+              <span class="image-badge glass-badge">2 SCREENSHOTS</span>
+              <span class="image-arrow">↗</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-type">IOT · SMART HEALTHCARE CONCEPT</span>
+                <h3>Wearable IoT — Heart Rate & SpO₂ Monitoring</h3>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <p>Merancang konsep perangkat wearable berbasis ESP32 dan sensor MAX30102 untuk pemantauan Heart Rate & SpO₂ lansia secara real-time.</p>
+          </button>
+        </article>
+
+        <!-- 07 -->
+        <article class="project-card gs-reveal" data-category="iot" data-project="temperature">
+          <button class="project-open" aria-label="Detail Temperature and Humidity Monitoring">
+            <div class="project-image skeleton-wrap">
+              <img src="assets/temp-cover.webp" alt="Dokumentasi Praktikum IoT ESP32 DHT22" loading="lazy">
+              <span class="image-index">07</span>
+              <span class="image-badge glass-badge">4 SCREENSHOTS</span>
+              <span class="image-arrow">↗</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-type">IOT · HARDWARE & MQTT IMPLEMENTATION</span>
+                <h3>Temperature & Humidity Monitoring — Raspberry Pi</h3>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <p>Mengimplementasikan sistem monitoring suhu dan kelembapan laboratorium menggunakan ESP32, DHT22, protokol MQTT (HiveMQ), Node-RED, dan Raspberry Pi.</p>
+          </button>
+        </article>
+
+        <!-- 08 -->
+        <article class="project-card gs-reveal" data-category="iot" data-project="deepin">
+          <button class="project-open" aria-label="Detail Eksplorasi Distro Linux Deepin">
+            <div class="project-image skeleton-wrap">
+              <img src="assets/deepin-cover.webp" alt="Dokumentasi Eksplorasi Distro Linux Deepin" loading="lazy">
+              <span class="image-index">08</span>
+              <span class="image-badge glass-badge">3 SCREENSHOTS</span>
+              <span class="image-arrow">↗</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-type">OPERATING SYSTEMS · EXPLORATION</span>
+                <h3>Eksplorasi Distro Linux Deepin</h3>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <p>Mengeksplorasi lingkungan desktop, antarmuka, dan karakteristik sistem operasi Linux Deepin serta membandingkannya dengan distro Linux lain.</p>
+          </button>
+        </article>
+
+        <!-- 09 -->
+        <article class="project-card gs-reveal" data-category="research" data-project="antikorupsi">
+          <button class="project-open" aria-label="Detail Penyuluhan Anti Korupsi">
+            <div class="project-image skeleton-wrap">
+              <img src="assets/antikorupsi-cover.webp" alt="Tim Penyuluhan Anti Korupsi Universitas Paramadina" loading="lazy">
+              <span class="image-index">09</span>
+              <span class="image-badge glass-badge">4 SCREENSHOTS · NOMINEE</span>
+              <span class="image-arrow">↗</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-type">DIGITAL CAMPAIGN · SOCIAL EDUCATION</span>
+                <h3>Penyuluhan Anti Korupsi melalui Instagram</h3>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <p>Kampanye edukasi publik mengenai integritas dan penyalahgunaan fasilitas umum melalui Instagram (@korupsi.zero) — meraih Nominasi Kelompok Ter-Kreatif.</p>
+          </button>
+        </article>
+
+        <!-- 10 -->
+        <article class="project-card gs-reveal" data-category="research" data-project="aiprompt">
+          <button class="project-open" aria-label="Detail AI Prompting Research">
+            <div class="project-image skeleton-wrap">
+              <img src="assets/ai-prompting.webp" alt="Tabel Pengujian AI Prompting Research" loading="lazy">
+              <span class="image-index">10</span>
+              <span class="image-badge glass-badge">RESEARCH PAPER</span>
+              <span class="image-arrow">↗</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-type">GENERATIVE AI · EMPIRICAL TESTING</span>
+                <h3>AI Prompting Research</h3>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <p>Menguji dan membandingkan pengaruh berbagai teknik penyusunan prompt pada Generative AI terhadap kualitas serta efisiensi kode Python yang dihasilkan.</p>
+          </button>
+        </article>
+      </div>
+      <p class="project-footnote"></p>
+    </section>
+
+    <section class="experience section-wrap" id="experience">
+      <div class="section-kicker gs-reveal"><span>04 / BEYOND THE SCREEN</span><span class="kicker-line"></span></div>
+      <div class="experience-grid">
+        <div class="gs-reveal">
+          <h2>Growing through<br><em>people & purpose.</em></h2>
+          <p>Pengalaman organisasi, kerelawanan pendidikan, dan mentoring mengajarkan saya bahwa hasil yang baik lahir dari komunikasi yang empatik, koordinasi, dan kerja sama tim.</p>
+        </div>
+        <div class="timeline">
+          <article class="gs-reveal">
+            <span class="timeline-date">2026</span>
+            <div>
+              <h3>Mentor — Paramora</h3>
+              <p>Mendampingi dan membimbing peserta selama rangkaian kegiatan orientasi kampus, membantu penyampaian informasi, serta membangun komunikasi dan interaksi yang positif.</p>
+              <span class="timeline-tags">Communication · Leadership · Public Speaking · Adaptability</span>
+              <div class="exp-gallery">
+                <div class="skeleton-wrap"><img src="assets/exp-mentor1.webp" alt="Dokumentasi Mentor Paramora" loading="lazy"></div>
+                <div class="skeleton-wrap"><img src="assets/exp-mentor2.webp" alt="Kebersamaan Kelompok Paramora" loading="lazy"></div>
+              </div>
+            </div>
+          </article>
+          <article class="gs-reveal">
+            <span class="timeline-date">2025</span>
+            <div>
+              <h3>Pengajar / Teaching Volunteer — EDC Mengajar</h3>
+              <p>Berpartisipasi dalam program pengabdian dan edukasi di sekolah dasar dengan menyampaikan materi pembelajaran interaktif, membimbing siswa, dan mendorong partisipasi aktif di kelas.</p>
+              <span class="timeline-tags">Teaching · Public Speaking · Teamwork · Responsibility</span>
+              <div class="exp-gallery">
+                <div class="skeleton-wrap">
+                  <img src="assets/exp-edc1.webp" alt="Suasana kelas dan karya mewarnai siswa bersama tim EDC Mengajar" loading="lazy">
+                </div>
+                <div class="skeleton-wrap">
+                  <img src="assets/exp-edc2.webp" alt="Foto bersama tim pengajar EDC Mengajar dan siswa perwakilan kelas" loading="lazy">
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="gs-reveal">
+            <span class="timeline-date">2024—2025</span>
+            <div>
+              <h3>Public Relations — IPRouting & Grapasprada</h3>
+              <p>Bertanggung jawab dalam publikasi konten media sosial, penyebaran informasi acara, dokumentasi foto, video, dan live report, serta koordinasi promosi kegiatan organisasi.</p>
+              <span class="timeline-tags">Content Creation · Social Media Management · Coordination</span>
+              <div class="exp-gallery">
+                <div class="skeleton-wrap"><img src="assets/exp-pr1.webp" alt="Dokumentasi Public Relations IPRouting 2025" loading="lazy"></div>
+                <div class="skeleton-wrap"><img src="assets/exp-pr2.webp" alt="Dokumentasi Public Relations Grapasprada" loading="lazy"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="certificates section-wrap" id="certificates">
+      <div class="section-kicker gs-reveal"><span>05 / CREDENTIALS</span><span class="kicker-line"></span></div>
+      <div class="skills-heading gs-reveal">
+        <h2>Certificates & <em>learning.</em></h2>
+        <p>Sertifikasi penyelesaian pelatihan berbasis AI & pengolahan data.</p>
+      </div>
+      <div class="cert-grid">
+        <article class="cert-card glass-panel hover-tilt gs-reveal">
+          <span class="cert-code">MDL-565 · IBM GRANITE</span>
+          <h3>Data Classification and Summarization Using IBM Granite</h3>
+          <div class="cert-meta">
+            <span>Completed: 22 May 2025</span>
+            <span>3 hrs 30 mins</span>
+          </div>
+        </article>
+        <article class="cert-card glass-panel hover-tilt gs-reveal">
+          <span class="cert-code">MDL-563 · IBM GRANITE</span>
+          <h3>Classifying Data Using IBM Granite</h3>
+          <div class="cert-meta">
+            <span>Completed: 20 May 2025</span>
+            <span>1 hr 30 mins</span>
+          </div>
+        </article>
+        <article class="cert-card glass-panel hover-tilt gs-reveal">
+          <span class="cert-code">MDL-564 · IBM GRANITE</span>
+          <h3>Summarizing Data Using IBM Granite</h3>
+          <div class="cert-meta">
+            <span>Completed: 20 May 2025</span>
+            <span>1 hr 30 mins</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div class="contact-panel gs-reveal">
+        <div id="vanta-contact-bg" class="vanta-contact-bg" aria-hidden="true"></div>
+        <div class="contact-top">
+          <span>06 / GET IN TOUCH</span>
+          <span>OPEN TO NEW CONNECTIONS ↗</span>
+        </div>
+        <h2>Have a project<br>in <em id="rn-mind">mind?</em></h2>
+        <p>Let’s connect, exchange ideas, and create something meaningful.</p>
+        <div class="contact-actions-row">
+          <a class="contact-email magnetic-btn" href="mailto:naylanramalia@gmail.com">naylanramalia@gmail.com <span>↗</span></a>
+          <button type="button" class="copy-email-btn glass-badge" id="copyEmailBtn" aria-label="Salin alamat email">
+            <span class="copy-label">Copy email</span>
+          </button>
+        </div>
+        <div class="contact-bottom">
+          <a href="tel:+6285711629210" class="micro-link">+62 857 1162 9210</a>
+          <a href="https://github.com/NaylaNurAmalia" target="_blank" rel="noopener noreferrer" class="micro-link">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/nayla-nur-amalia-61106a368" target="_blank" rel="noopener noreferrer" class="micro-link">LinkedIn ↗</a>
+          <span>South Cikarang, West Java</span>
+          <span>© 2026 NAYLA NUR AMALIA</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#home"><span class="brand-mark">N.</span><span>NAYLA NUR AMALIA</span></a>
+    <span>MADE WITH CURIOSITY & PURPOSE.</span>
+    <a href="#home" class="micro-link">BACK TO TOP ↑</a>
+  </footer>
+
+  <dialog class="project-modal glass-modal" id="projectModal">
+    <button class="modal-close" aria-label="Tutup detail">×</button>
+    <div class="modal-content" id="modalContent"></div>
+  </dialog>
+
+  <!-- 1. Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <!-- 2. GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- 3. Three.js + Vanta.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.birds.min.js"></script>
+  <!-- 4. Rough Notation -->
+  <script src="https://unpkg.com/rough-notation/lib/rough-notation.iife.js"></script>
+  <!-- 5. Lottie Web -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+  <!-- 6. Motion (Framer Motion DOM / Motion One) -->
+  <script type="module">
+    import { animate, stagger, inView, hover, press } from "https://cdn.jsdelivr.net/npm/motion@11.11.13/+esm";
+    window.MotionLib = { animate, stagger, inView, hover, press };
+    window.dispatchEvent(new Event('motion-ready'));
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
