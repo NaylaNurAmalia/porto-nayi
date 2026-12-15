@@ -52,7 +52,7 @@ body {
 }
 
 /* =========================================================
-   1. GRAIN TEXTURE & SCROLL PROGRESS
+1. GRAIN TEXTURE & SCROLL PROGRESS
    ========================================================= */
 .grain {
   position: fixed;
@@ -88,7 +88,7 @@ body {
 }
 
 /* =========================================================
-   2. GLASSMORPHISM SURFACES & CARDS
+2. GLASSMORPHISM SURFACES & CARDS
    ========================================================= */
 .glass-surface {
   background: rgba(220, 225, 208, 0.55);
@@ -139,7 +139,7 @@ body {
 }
 
 /* =========================================================
-   3. SKELETON SHIMMER (Loading Placeholder Effect)
+3. SKELETON SHIMMER (Loading Placeholder Effect)
    ========================================================= */
 .skeleton-wrap {
   position: relative;
@@ -197,7 +197,7 @@ body {
 }
 
 /* =========================================================
-   4. VANTA.JS CONTAINERS
+4. VANTA.JS CONTAINERS
    ========================================================= */
 .vanta-bg {
   position: absolute;
@@ -218,7 +218,7 @@ body {
 }
 
 /* =========================================================
-   5. NAVIGATION & TOPBAR
+5. NAVIGATION & TOPBAR
    ========================================================= */
 .topbar {
   height: 82px;
@@ -380,7 +380,7 @@ body {
 }
 
 /* =========================================================
-   6. HERO SECTION
+6. HERO SECTION
    ========================================================= */
 .hero {
   min-height: 710px;
@@ -402,7 +402,7 @@ body {
 
 .eyebrow, .mini-label, .section-kicker, .project-type, .timeline-date,
 .contact-top, .hero-meta, .scroll-cue, .project-footnote,
-footer > span, footer > a:last-child, .cert-code, .group-label, .image-badge {
+.cert-code, .group-label, .image-badge {
   font: 500 10px var(--mono);
   letter-spacing: 0.09em;
 }
@@ -636,7 +636,7 @@ h1 em, h2 em {
 }
 
 /* =========================================================
-   7. MARQUEE STRIP
+7. MARQUEE STRIP
    ========================================================= */
 .intro-strip {
   background: var(--green-dark);
@@ -674,7 +674,7 @@ h1 em, h2 em {
 }
 
 /* =========================================================
-   8. ABOUT & SKILLS
+8. ABOUT & SKILLS
    ========================================================= */
 .section-kicker {
   display: flex;
@@ -914,7 +914,7 @@ h1 em, h2 em {
 }
 
 /* =========================================================
-   9. PROJECTS & CARD HOVER EFFECTS
+9. PROJECTS & CARD HOVER EFFECTS
    ========================================================= */
 .work {
   padding-top: 40px;
@@ -1155,7 +1155,7 @@ h1 em, h2 em {
 }
 
 /* =========================================================
-   10. EXPERIENCE & CERTIFICATES
+10. EXPERIENCE & CERTIFICATES
    ========================================================= */
 .experience {
   padding-top: 90px;
@@ -1289,17 +1289,17 @@ h1 em, h2 em {
 }
 
 /* =========================================================
-   11. CONTACT & FOOTER
+11. UNIFIED FINAL CONTACT & FOOTER SECTION
    ========================================================= */
 .contact {
   padding-top: 90px;
-  padding-bottom: 100px;
+  padding-bottom: 80px;
 }
 
 .contact-panel {
   background: var(--green-dark);
   color: var(--paper);
-  padding: 46px 6% 30px;
+  padding: 46px 6% 32px;
   border-radius: 24px;
   position: relative;
   overflow: hidden;
@@ -1317,7 +1317,7 @@ h1 em, h2 em {
   pointer-events: none;
 }
 
-.contact-top, .contact h2, .contact-panel > p, .contact-actions-row, .contact-bottom {
+.contact-top, .contact h2, .contact-panel > p, .contact-actions-row, .contact-bottom, .contact-panel-footer {
   position: relative;
   z-index: 1;
 }
@@ -1332,7 +1332,7 @@ h1 em, h2 em {
 .contact h2 {
   font: 800 clamp(55px, 8vw, 100px) / 0.95 var(--display);
   letter-spacing: -0.08em;
-  margin: 64px 0 22px;
+  margin: 56px 0 22px;
 }
 
 .contact h2 em {
@@ -1399,41 +1399,105 @@ h1 em, h2 em {
 
 .contact-bottom {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
+  align-items: center;
   border-top: 1px solid rgba(255, 255, 255, 0.2);
-  padding-top: 20px;
-  margin-top: 80px;
-  font: 9px var(--mono);
-  letter-spacing: 0.04em;
+  padding-top: 22px;
+  margin-top: 64px;
+  font: 10px var(--mono);
+  letter-spacing: 0.05em;
   color: #c6d0b6;
-  gap: 15px;
+  gap: 16px;
 }
 
-.contact-bottom a {
-  color: inherit;
+/* Social Media Icon Buttons */
+.social-icon-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.social-icon-link {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #f5f2e9;
+  background: rgba(255, 255, 255, 0.08);
   text-decoration: none;
+  transition: transform 0.25s var(--ease-spring), background 0.25s ease, border-color 0.25s ease;
 }
 
-.contact-bottom a:hover {
+.social-icon-link:hover {
+  transform: translateY(-3px) scale(1.06);
+  background: rgba(255, 255, 255, 0.22);
+  border-color: #c9d5ae;
   color: #fff;
 }
 
-footer {
-  padding: 24px 7.2%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  border-top: 1px solid var(--line);
+.social-icon-link svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
 }
 
-footer > span, footer > a:last-child {
-  font-size: 9px;
-  color: var(--muted);
+/* Unified Footer Line Inside Contact Card */
+.contact-panel-footer {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font: 9.5px var(--mono);
+  letter-spacing: 0.08em;
+  color: rgba(245, 242, 233, 0.72);
+}
+
+/* Floating Back to Top Icon Button (Always accessible at bottom-right) */
+.floating-top-btn {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--green-dark);
+  color: var(--paper);
+  border: 1px solid rgba(245, 242, 233, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-decoration: none;
+  box-shadow: 0 10px 24px rgba(32, 37, 31, 0.22);
+  z-index: 35;
+  transition: transform 0.25s var(--ease-spring), background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.floating-top-btn:hover {
+  transform: translateY(-4px) scale(1.06);
+  background: var(--red);
+  box-shadow: 0 14px 28px rgba(201, 107, 98, 0.32);
+}
+
+.floating-top-btn svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 /* =========================================================
-   12. MODAL & GALLERY
+12. MODAL & GALLERY
    ========================================================= */
 .project-modal {
   width: min(860px, calc(100% - 28px));
@@ -1560,7 +1624,7 @@ footer > span, footer > a:last-child {
 }
 
 /* =========================================================
-   13. RESPONSIVE MEDIA QUERIES
+13. RESPONSIVE MEDIA QUERIES
    ========================================================= */
 @media (max-width: 900px) {
   .section-wrap {
@@ -1661,157 +1725,77 @@ footer > span, footer > a:last-child {
     margin-bottom: 24px;
   }
   h1 {
-    font-size: clamp(46px, 13.5vw, 72px);
-  }
-  .hero-intro {
-    font-size: 13px;
-  }
-  .hero-meta {
-    margin-top: 42px;
-    flex-direction: column;
-    gap: 9px;
-    font-size: 8px;
+    font-size: clamp(46px, 13vw, 68px);
   }
   .hero-visual {
     order: 2;
-    height: 410px;
-    margin-top: 35px;
-    width: 100%;
+    height: 360px;
+    margin-top: 38px;
   }
   .portrait-backdrop {
-    width: 83%;
+    width: 290px;
     height: 82%;
-    right: 8%;
-  }
-  .portrait {
-    max-height: 410px;
+    right: auto;
   }
   .orbit-one {
-    width: 330px;
-    height: 330px;
-    right: 3%;
-    top: 15px;
+    width: 310px;
+    height: 310px;
+    right: auto;
   }
   .orbit-two {
-    width: 370px;
-    height: 370px;
-    right: -1%;
-    top: -5px;
+    width: 350px;
+    height: 350px;
+    right: auto;
   }
   .portrait-sticker {
     left: 0;
-    bottom: 55px;
-    padding: 10px 12px;
+    bottom: 24px;
   }
   .vertical-note {
-    right: 0;
+    display: none;
+  }
+  .hero-meta {
+    margin-top: 36px;
+    flex-wrap: wrap;
+    gap: 12px 20px;
   }
   .scroll-cue {
     left: 7%;
-    bottom: 30px;
+    bottom: 24px;
   }
-  .intro-strip p {
-    font-size: 8px;
-  }
-  .intro-strip b {
-    margin: 0 12px;
-  }
-  .about {
-    padding-top: 85px;
-    padding-bottom: 85px;
-  }
-  .about-grid {
+  .about-grid, .experience-grid, .project-grid {
     grid-template-columns: 1fr;
-    gap: 15px;
-    padding-top: 34px;
-  }
-  .about h2, .skills h2, .work h2, .experience h2, .certificates h2 {
-    font-size: 44px;
-  }
-  .about-lead {
-    font-size: 19px;
-  }
-  .about-body > p {
-    font-size: 13px;
-  }
-  .education-card {
-    gap: 12px;
-    flex-wrap: wrap;
-  }
-  .education-card div {
-    min-width: 150px;
-  }
-  .gpa {
-    margin-left: auto;
-  }
-  .skills {
-    padding-bottom: 85px;
   }
   .skills-heading, .work-heading {
     flex-direction: column;
     align-items: flex-start;
-    gap: 14px;
-  }
-  .skills-heading p, .work-heading > p {
-    margin-right: 0;
-  }
-  .skill-card {
-    padding: 24px 20px;
-  }
-  .work {
-    padding-bottom: 85px;
-  }
-  .project-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-  .project-image, .image-tall {
-    height: 210px;
-  }
-  .experience {
-    padding-top: 70px;
-    padding-bottom: 80px;
-  }
-  .experience-grid {
-    grid-template-columns: 1fr;
-    gap: 32px;
-    padding-top: 34px;
+    gap: 16px;
   }
   .timeline article {
     grid-template-columns: 1fr;
     gap: 6px;
   }
-  .certificates {
-    padding-top: 75px;
-  }
-  .contact {
-    padding-top: 60px;
-    padding-bottom: 70px;
+  .exp-gallery {
+    grid-template-columns: 1fr;
   }
   .contact-panel {
-    padding: 32px 22px 24px;
-    border-radius: 18px;
+    padding: 34px 22px 26px;
   }
   .contact-panel::after {
-    font-size: 210px;
-  }
-  .contact h2 {
-    margin: 44px 0 18px;
+    font-size: 200px;
   }
   .contact-bottom {
     flex-direction: column;
-    margin-top: 50px;
-    gap: 10px;
+    align-items: flex-start;
+    margin-top: 44px;
   }
-  footer {
-    flex-direction: column;
-    gap: 12px;
-    text-align: center;
+  .floating-top-btn {
+    right: 16px;
+    bottom: 16px;
+    width: 42px;
+    height: 42px;
   }
   .modal-content {
-    padding: 24px 18px;
-  }
-  .modal-content h2 {
-    font-size: 23px;
+    padding: 28px 20px;
   }
 }

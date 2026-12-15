@@ -1,208 +1,206 @@
 const projectDetails = {
   mua: {
-    title: 'Website MUA & Prototype Smart Suitcase Sederhana',
+    title: 'MUA Website & Simple Smart Suitcase Prototype',
     type: 'WEB DEVELOPMENT · DESIGN THINKING PROTOTYPE',
     image: 'assets/mua-hero.webp',
-    summary: 'Seorang makeup artist membutuhkan media digital untuk memperkenalkan jasa, menampilkan portofolio hasil makeup, dan memudahkan calon pelanggan memperoleh informasi serta melakukan konsultasi atau booking. Selain pengembangan website, tim juga merancang prototype fisik Smart Suitcase.',
-    role: 'Web Developer — mengembangkan website Nichanissa Makeup dan membantu proses pembuatan prototype Smart Suitcase.',
+    summary: 'A makeup artist needed a digital platform to promote her services, show her makeup portfolio, and make it easy for clients to get information or book an appointment. Besides building the website, our team also designed a physical Smart Suitcase prototype.',
+    role: 'Web Developer — built the Nichanissa Makeup website and helped create the Smart Suitcase prototype.',
     tasks: [
-      'Mengembangkan website MUA dengan bantuan AI sebagai alat bantu pembuatan kode.',
-      'Memasukkan dan mengelola kode HTML, CSS, dan JavaScript melalui Visual Studio Code.',
-      'Merancang tampilan bagian Beranda, Tentang, Layanan, Galeri Portofolio, dan Kontak/Booking.',
-      'Membantu proses pembuatan prototype Smart Suitcase dalam proyek kelompok mata kuliah Berpikir Desain.'
+      'Developed the MUA website using AI tools to assist with code generation.',
+      'Managed and edited HTML, CSS, and JavaScript files in Visual Studio Code.',
+      'Designed the Home, About, Services, Portfolio Gallery, and Contact/Booking sections.',
+      'Helped build the physical Smart Suitcase prototype for a Design Thinking group project.'
     ],
     stack: 'HTML · CSS · JavaScript · GitHub · Visual Studio Code · AI Tools',
-    impact: 'Menghasilkan website promosi digital bagi Nichanissa Makeup untuk menampilkan portofolio, daftar layanan, dan informasi kontak, dilengkapi prototype fisik Smart Suitcase.',
+    impact: 'Delivered a promotional website for Nichanissa Makeup to showcase her portfolio, service list, and contact details, along with a Smart Suitcase prototype.',
     gallery: [
-      { src: 'assets/mua-cover.webp', caption: 'Dokumentasi Presentasi & Prototype Smart Suitcase' },
-      { src: 'assets/mua-about.webp', caption: 'Halaman Tentang — Nichanissa Makeup' },
-      { src: 'assets/mua-services.webp', caption: 'Halaman Layanan (Wedding, Engagement, Graduation, Event)' },
-      { src: 'assets/mua-gallery.webp', caption: 'Galeri Portofolio Makeup' },
-      { src: 'assets/mua-contact.webp', caption: 'Halaman Kontak & Linktree Booking' }
+      { src: 'assets/mua-about.webp', caption: 'About Page — Nichanissa Makeup' },
+      { src: 'assets/mua-services.webp', caption: 'Services Page (Wedding, Engagement, Graduation, Event)' },
+      { src: 'assets/mua-gallery.webp', caption: 'Makeup Portfolio Gallery' },
+      { src: 'assets/mua-contact.webp', caption: 'Contact & Booking Page' }
     ]
   },
   parmafood: {
     title: 'ParmaFood Web Application',
     type: 'UI/UX DESIGN · SYSTEM DOCUMENTATION',
-    image: 'assets/parmafood-cover.webp',
-    summary: 'Tingginya jumlah pengunjung warung makan di sekitar Universitas Paramadina pada jam makan siang menyebabkan antrean panjang dan waktu tunggu yang lama, sementara mahasiswa memiliki waktu istirahat terbatas. ParmaFood dirancang sebagai solusi pemesanan makanan kampus yang praktis.',
-    role: 'UI/UX Designer & Document Formatting — merancang antarmuka pengguna menggunakan Figma dan menyusun keseluruhan dokumentasi sistem proyek.',
+    image: 'assets/parmafood-buyer-home.webp',
+    summary: 'Many students visit food stalls around Universitas Paramadina during lunch hours, causing long lines and waiting times while break time is short. ParmaFood was designed as a practical campus food ordering solution.',
+    role: 'UI/UX Designer & Document Formatting — designed the user interface in Figma and organized the full project documentation.',
     tasks: [
-      'Merancang tampilan aplikasi untuk sisi Pembeli dan Penjual menggunakan Figma.',
-      'Membuat diagram pendukung sistem, seperti flowchart, use case, dan activity diagram.',
-      'Menyusun keseluruhan dokumen proyek menggunakan Microsoft Word.',
-      'Mendokumentasikan rancangan dan alur penggunaan aplikasi.'
+      'Designed app screens for both Buyers and Sellers using Figma.',
+      'Created system diagrams, including flowcharts, use case diagrams, and activity diagrams.',
+      'Compiled and formatted the complete project document using Microsoft Word.',
+      'Documented the application design and user flow.'
     ],
     stack: 'Figma · Microsoft Word · HTML · CSS · JavaScript · Visual Studio Code · DBeaver · PostgreSQL',
-    impact: 'Menghasilkan rancangan antarmuka lengkap (pembeli & penjual) serta dokumentasi sistem ParmaFood sebagai panduan pengembangan aplikasi pemesanan makanan digital.',
+    impact: 'Produced a complete UI/UX design (for buyers and sellers) and system documentation as a guide for developing a digital campus food ordering app.',
     gallery: [
-      { src: 'assets/parmafood-login.webp', caption: 'Halaman Login Pembeli & Penjual' },
-      { src: 'assets/parmafood-buyer-home.webp', caption: 'Beranda Pembeli & Lokasi Pick-up' },
-      { src: 'assets/parmafood-payment.webp', caption: 'Konfirmasi Pesanan & Metode Pembayaran' },
-      { src: 'assets/parmafood-seller-home.webp', caption: 'Dashboard Penjual & Status Kampus' },
-      { src: 'assets/parmafood-menu.webp', caption: 'Kelola Menu Makanan Penjual' },
-      { src: 'assets/parmafood-orders.webp', caption: 'Manajemen Pesanan Masuk Penjual' },
-      { src: 'assets/parmafood-report.webp', caption: 'Laporan Penjualan Harian/Bulanan' },
-      { src: 'assets/parmafood-diagrams.webp', caption: 'Diagram Alur & Sistem ParmaFood' }
+      { src: 'assets/parmafood-login.webp', caption: 'Buyer & Seller Login Page' },
+      { src: 'assets/parmafood-buyer-home.webp', caption: 'Buyer Home & Pick-up Location' },
+      { src: 'assets/parmafood-payment.webp', caption: 'Order Confirmation & Payment Method' },
+      { src: 'assets/parmafood-seller-home.webp', caption: 'Seller Dashboard & Store Status' },
+      { src: 'assets/parmafood-menu.webp', caption: 'Seller Food Menu Management' },
+      { src: 'assets/parmafood-orders.webp', caption: 'Incoming Orders Management' },
+      { src: 'assets/parmafood-report.webp', caption: 'Daily & Monthly Sales Report' },
+      { src: 'assets/parmafood-diagrams.webp', caption: 'ParmaFood System & Flow Diagrams' }
     ]
   },
   suarakita: {
     title: 'SuaraKita UP! — Student Aspiration & Complaint Platform',
     type: 'UI/UX · NEED FINDING & PROTOTYPE',
-    image: 'assets/suarakita-cover.webp',
-    summary: 'Mahasiswa membutuhkan wadah untuk menyampaikan aspirasi dan pengaduan terkait lingkungan kampus secara aman dan terstruktur, dengan memperhatikan privasi pelapor serta transparansi status tindak lanjut laporan.',
-    role: 'UI/UX & System Design — berkontribusi dalam proses need finding, perancangan solusi, dan pengembangan prototype aplikasi.',
+    image: 'assets/suarakita-student.webp',
+    summary: 'Students needed a safe and structured platform to share campus feedback and complaints, while keeping user privacy protected and showing clear report status updates.',
+    role: 'UI/UX & System Design — contributed to user need finding, solution planning, and app prototype design.',
     tasks: [
-      'Membantu mengidentifikasi permasalahan dan kebutuhan pengguna melalui proses need finding.',
-      'Menyusun kebutuhan pengguna sebagai dasar perancangan sistem.',
-      'Membantu merancang prototype antarmuka portal mahasiswa dan dashboard petugas menggunakan Figma.',
-      'Mengembangkan gambaran alur penyampaian aspirasi dan pengaduan kekerasan (Satgas PPKPT).'
+      'Identified user problems and needs through the need-finding process.',
+      'Listed user requirements as the base for system design.',
+      'Designed interface prototypes for the student portal and admin dashboard using Figma.',
+      'Created the workflow for sharing feedback and safe reporting (including Satgas PPKPT).'
     ],
     stack: 'Figma · Canva · Draw.io · HTML · CSS · JavaScript · Visual Studio Code',
-    impact: 'Menghasilkan rancangan prototype platform SuaraKita UP! sebagai wadah penyampaian aspirasi dan pengaduan mahasiswa yang menjaga privasi pelapor serta mempermudah pemantauan laporan.',
+    impact: 'Created the SuaraKita UP! prototype platform to help students submit feedback and reports safely while making report tracking easier.',
     gallery: [
-      { src: 'assets/suarakita-login.webp', caption: 'Halaman Login Portal SuaraKita UP!' },
-      { src: 'assets/suarakita-student.webp', caption: 'Beranda Portal Mahasiswa & Pilihan Layanan' },
-      { src: 'assets/suarakita-sema.webp', caption: 'Dashboard Petugas SEMA' },
-      { src: 'assets/suarakita-ppkpt.webp', caption: 'Dashboard Khusus Satgas PPKPT' }
+      { src: 'assets/suarakita-login.webp', caption: 'SuaraKita UP! Portal Login Page' },
+      { src: 'assets/suarakita-student.webp', caption: 'Student Portal Home & Service Menu' },
+      { src: 'assets/suarakita-sema.webp', caption: 'SEMA Officer Dashboard' },
+      { src: 'assets/suarakita-ppkpt.webp', caption: 'Satgas PPKPT Dedicated Dashboard' }
     ]
   },
   jiwa: {
-    title: 'Redesign Aplikasi Jiwa+ — Janji Jiwa',
+    title: 'Jiwa+ App Redesign — Janji Jiwa',
     type: 'SYSTEM DESIGN · PROTOTYPE MODEL',
     image: 'assets/jiwa-cover.webp',
-    summary: 'Aplikasi Jiwa+ memiliki permasalahan pada proses pemesanan take away, terutama perubahan status pesanan yang belum sesuai kondisi aktual serta sistem rating yang belum menyesuaikan jenis pesanan dan metode layanan.',
-    role: 'System Design & Documentation — berkontribusi dalam pembuatan diagram sistem, penyusunan laporan, dan materi presentasi bersama kelompok.',
+    summary: 'The Jiwa+ app had issues in the take-away ordering flow, especially order status updates that did not match real conditions and a rating system that did not fit different order types.',
+    role: 'System Design & Documentation — contributed to creating system diagrams, writing the report, and preparing presentation slides with the team.',
     tasks: [
-      'Membuat activity diagram dan diagram alur untuk menggambarkan rancangan sistem.',
-      'Berkontribusi dalam penyusunan dokumen laporan bersama anggota kelompok.',
-      'Membuat materi presentasi menggunakan Canva bersama kelompok.',
-      'Membantu mendokumentasikan usulan fitur pengembangan aplikasi Jiwa+.'
+      'Created activity diagrams and flowcharts to show the new system design.',
+      'Contributed to writing the project report with group members.',
+      'Designed presentation slides using Canva with the team.',
+      'Documented proposed feature improvements for the Jiwa+ app.'
     ],
     stack: 'Microsoft Word · Canva · Draw.io',
-    impact: 'Menghasilkan rancangan pengembangan aplikasi Jiwa+ menggunakan model Prototype dengan usulan fitur auto cancel, validasi pesanan melalui QR Code, dan sistem rating dinamis.',
-    note: 'Rancangan ini merupakan usulan solusi akademik menggunakan model Prototype.',
+    impact: 'Produced a redesign concept for the Jiwa+ app using the Prototype model, featuring a 3-minute auto-cancel system, QR Code order validation, and dynamic ratings.',
+    note: 'This design is an academic solution proposal using the Prototype model.',
     gallery: [
-      { src: 'assets/jiwa-screens.webp', caption: 'Mockup Alur Detail Status, Notifikasi, QR Pickup, Rating & Barcode' },
-      { src: 'assets/jiwajiwa-flow.webp', caption: 'Activity Diagram — Fitur Auto Cancel 3 Menit' }
+      { src: 'assets/jiwa-screens.webp', caption: 'Mockups of Order Status, Notifications, QR Pickup, Rating & Barcode' },
+      { src: 'assets/jiwajiwa-flow.webp', caption: 'Activity Diagram — 3-Minute Auto Cancel Feature' }
     ]
   },
   journey: {
     title: 'Journey Rush: From Village to City — Game Design',
     type: 'GAME DESIGN · GDD & CONCEPT',
     image: 'assets/journey-cover.webp',
-    summary: 'Game bergenre endless runner umumnya berfokus pada pengumpulan skor dengan mekanisme berulang tanpa perkembangan cerita. Dibutuhkan konsep permainan sederhana yang memiliki alur cerita dan tantangan bertahap.',
-    role: 'Game Design & Documentation Contributor — berkontribusi dalam perancangan konsep permainan, desain layar game, dan penyusunan Game Design Document (GDD).',
+    summary: 'Most endless runner games only focus on high scores with repeated mechanics and no story. We wanted to design a simple game with a clear storyline and step-by-step challenges.',
+    role: 'Game Design & Documentation Contributor — helped design the game concept, game screens, and Game Design Document (GDD).',
     tasks: [
-      'Berkontribusi dalam penyusunan konsep game Journey Rush: From Village to City.',
-      'Membuat desain antarmuka dan tampilan gameplay bersama anggota kelompok.',
-      'Membantu menyusun Game Design Document (GDD).',
-      'Membuat materi presentasi mengenai konsep, gameplay, genre, target pemain, dan tantangan.'
+      'Helped develop the game concept for Journey Rush: From Village to City.',
+      'Designed game interfaces and gameplay screens with group members.',
+      'Assisted in writing the Game Design Document (GDD).',
+      'Prepared presentation slides explaining the concept, gameplay, genre, target players, and challenges.'
     ],
     stack: 'Canva · Microsoft Word · ChatGPT (Background Asset Generator)',
-    impact: 'Menghasilkan konsep dan GDD game bergenre Endless Runner, Adventure, dan Casual dengan narasi perjalanan kurir (Ucup) melintasi 3 chapter dari desa menuju kota besar.',
+    impact: 'Created a casual endless runner adventure game concept and GDD following a courier (Ucup) traveling across 3 chapters from a village to a big city.',
     gallery: [
-      { src: 'assets/journey-village.webp', caption: 'Chapter 1: Desa — Gameplay & Power-Up' },
-      { src: 'assets/journey-town.webp', caption: 'Chapter 2: Kota Kecil — Variasi Rintangan' },
-      { src: 'assets/journey-city.webp', caption: 'Chapter 3: Kota Besar — Tantangan Lanjutan' }
+      { src: 'assets/journey-village.webp', caption: 'Chapter 1: Village — Gameplay & Power-Ups' },
+      { src: 'assets/journey-town.webp', caption: 'Chapter 2: Small Town — Obstacle Variations' },
+      { src: 'assets/journey-city.webp', caption: 'Chapter 3: Big City — Advanced Challenges' }
     ]
   },
   wearable: {
     title: 'Wearable IoT — Heart Rate & SpO₂ Monitoring',
     type: 'IOT · SMART HEALTHCARE CONCEPT',
     image: 'assets/wearable-cover.webp',
-    summary: 'Pemantauan indikator Heart Rate dan SpO₂ secara berkelanjutan sangat penting bagi lansia. Pengukuran manual dapat menyulitkan keluarga atau pendamping mengetahui perubahan kondisi kesehatan secara cepat saat lansia berada di rumah.',
-    role: 'IoT System Designer — merancang konsep sistem monitoring kesehatan berbasis IoT.',
+    summary: 'Continuous monitoring of Heart Rate and SpO₂ is very important for elderly people. Manual checks make it hard for family members or caregivers to notice sudden health changes quickly at home.',
+    role: 'IoT System Designer — designed the IoT-based health monitoring system concept.',
     tasks: [
-      'Merancang konsep sistem wearable untuk pemantauan Heart Rate dan SpO₂.',
-      'Menentukan komponen utama yang dibutuhkan, seperti sensor MAX30102 dan mikrokontroler ESP32.',
-      'Menyusun alur pengiriman data melalui protokol MQTT dan dashboard monitoring keluarga/caregiver.',
-      'Membuat dokumen spesifikasi (Use Case & Functional Requirement) serta materi presentasi Canva.'
+      'Designed a wearable system concept to monitor Heart Rate and SpO₂.',
+      'Selected main hardware components, including the MAX30102 sensor and ESP32 microcontroller.',
+      'Planned the data flow using the MQTT protocol and a monitoring dashboard for families/caregivers.',
+      'Created specification documents (Use Case & Functional Requirements) and Canva slides.'
     ],
-    stack: 'ESP32 (Rancangan) · MAX30102 (Rancangan) · MQTT · Canva · ChatGPT',
-    impact: 'Menghasilkan rancangan konsep sistem wearable Smart Healthcare berbasis IoT untuk pemantauan Heart Rate dan SpO₂ real-time dengan pengingat pengukuran dan notifikasi peringatan dini.',
+    stack: 'ESP32 (Concept) · MAX30102 (Concept) · MQTT · Canva · ChatGPT',
+    impact: 'Produced a Smart Healthcare IoT wearable concept for real-time Heart Rate and SpO₂ monitoring with measurement reminders and early warning alerts.',
     gallery: [
-      { src: 'assets/wearable-doc.webp', caption: 'Dokumen Identifikasi Tujuan, Use Case & Functional Requirement' }
+      { src: 'assets/wearable-doc.webp', caption: 'Project Goals, Use Case & Functional Requirements Document' }
     ]
   },
   temperature: {
     title: 'Temperature & Humidity Monitoring — Raspberry Pi',
     type: 'IOT · HARDWARE & MQTT IMPLEMENTATION',
-    image: 'assets/temp-cover.webp',
-    summary: 'Laboratorium komputer membutuhkan pemantauan suhu dan kelembapan ruangan secara real-time untuk menjaga kondisi lingkungan dan mendukung kinerja perangkat elektronik secara berkelanjutan.',
-    role: 'IoT System Designer — berkontribusi dalam perancangan dan implementasi sistem monitoring berbasis IoT.',
+    image: 'assets/temp-mqtt.webp',
+    summary: 'Computer laboratories need real-time room temperature and humidity monitoring to keep the environment stable and protect electronic devices.',
+    role: 'IoT System Designer — contributed to designing and building the IoT monitoring system.',
     tasks: [
-      'Merancang sistem monitoring suhu dan kelembapan menggunakan ESP32 dan sensor DHT22.',
-      'Menyusun alur komunikasi data menggunakan protokol MQTT dengan HiveMQ sebagai cloud broker.',
-      'Menerima dan menampilkan data sensor secara real-time pada Raspberry Pi serta dashboard web & Node-RED.',
-      'Membantu penyusunan dokumentasi dan laporan praktikum.'
+      'Built a temperature and humidity monitoring system using ESP32 and DHT22 sensors.',
+      'Set up data communication using the MQTT protocol with HiveMQ as the cloud broker.',
+      'Received and displayed real-time sensor data on a Raspberry Pi, web dashboard, and Node-RED.',
+      'Helped write the lab documentation and final report.'
     ],
     stack: 'ESP32 · DHT22 · Arduino IDE · MQTT · HiveMQ · Node-RED · Raspberry Pi',
-    impact: 'Berhasil mengimplementasikan sistem monitoring suhu dan kelembapan yang mengirimkan data sensor melalui jaringan Wi-Fi dan menampilkannya secara real-time pada dashboard Raspberry Pi.',
+    impact: 'Successfully built a temperature and humidity monitoring system that sends sensor data over Wi-Fi and displays it in real time on a Raspberry Pi dashboard.',
     gallery: [
-      { src: 'assets/temp-pi.webp', caption: 'Terminal Raspberry Pi Menerima Payload MQTT sensor/dht22' },
-      { src: 'assets/temp-mqtt.webp', caption: 'IoT MQTT Dashboard (Suhu, Kelembapan & Riwayat Data)' },
-      { src: 'assets/temp-nodered.webp', caption: 'Dashboard Monitoring Grafik & Gauge Node-RED' }
+      { src: 'assets/temp-pi.webp', caption: 'Raspberry Pi Terminal Receiving MQTT Payload sensor/dht22' },
+      { src: 'assets/temp-mqtt.webp', caption: 'IoT MQTT Dashboard (Temperature, Humidity & Data History)' },
+      { src: 'assets/temp-nodered.webp', caption: 'Node-RED Chart & Gauge Monitoring Dashboard' }
     ]
   },
   deepin: {
-    title: 'Eksplorasi Distro Linux Deepin',
+    title: 'Linux Deepin OS Exploration',
     type: 'OPERATING SYSTEMS · EXPLORATION',
     image: 'assets/deepin-cover.webp',
-    summary: 'Setiap distribusi Linux memiliki karakteristik, tampilan desktop, dan pengalaman penggunaan yang berbeda. Diperlukan eksplorasi langsung untuk memahami lingkungan desktop dan fitur yang ditawarkan Linux Deepin.',
-    role: 'System Explorer & Presentation Contributor — melakukan eksplorasi sistem operasi Deepin bersama kelompok dan menyusun materi presentasi.',
+    summary: 'Each Linux distribution has its own features, desktop interface, and user experience. Direct hands-on exploration was needed to understand the desktop environment and tools offered by Linux Deepin.',
+    role: 'System Explorer & Presentation Contributor — explored the Deepin operating system with the team and prepared presentation slides.',
     tasks: [
-      'Mengeksplorasi sistem operasi Linux Deepin secara langsung bersama anggota kelompok.',
-      'Mengamati tampilan desktop (DDE), fitur bawaan, dan pengalaman penggunaan.',
-      'Mempelajari karakteristik Deepin dan membandingkannya dengan distribusi Linux lainnya.',
-      'Menyusun materi hasil eksplorasi ke dalam presentasi PowerPoint.'
+      'Installed and explored the Linux Deepin operating system with group members.',
+      'Observed the Deepin Desktop Environment (DDE), built-in apps, and user experience.',
+      'Learned the key characteristics of Deepin and compared it with other Linux distros.',
+      'Compiled exploration findings into a PowerPoint presentation.'
     ],
     stack: 'Deepin Linux · Virtual Machine · PowerPoint',
-    impact: 'Memperoleh pemahaman praktis mengenai lingkungan desktop, arsitektur antarmuka, dan karakteristik sistem operasi Linux Deepin.',
+    impact: 'Gained practical understanding of the desktop environment, interface design, and system features of Linux Deepin.',
     gallery: [
-      { src: 'assets/deepin-slide.webp', caption: 'Slide Presentasi Projek Arsitektur Komputer — Linux Deepin' },
-      { src: 'assets/deepin-team.webp', caption: 'Dokumentasi Presentasi Kelompok di Kelas' }
+      { src: 'assets/deepin-slide.webp', caption: 'Computer Architecture Project Slide — Linux Deepin' }
     ]
   },
   antikorupsi: {
-    title: 'Penyuluhan Anti Korupsi melalui Instagram',
+    title: 'Anti-Corruption Campaign on Instagram',
     type: 'DIGITAL CAMPAIGN · SOCIAL EDUCATION',
     image: 'assets/antikorupsi-cover.webp',
-    summary: 'Penyalahgunaan fasilitas umum, termasuk pengalihfungsian jalan menjadi lahan parkir liar, dapat mengganggu hak dan kenyamanan masyarakat. Diperlukan edukasi publik untuk meningkatkan kesadaran mengenai integritas dan pencegahan korupsi.',
-    role: 'Team Member — berkontribusi dalam penyusunan laporan, pembuatan materi presentasi, desain poster, dan publikasi edukasi melalui Instagram (@korupsi.zero).',
+    summary: 'Misusing public facilities, such as turning public roads into illegal parking spaces, disrupts public rights and comfort. Public education is needed to raise awareness about honesty and preventing corruption.',
+    role: 'Team Member — contributed to writing the report, making presentation slides, designing posters, and publishing educational content on Instagram (@korupsi.zero).',
     tasks: [
-      'Berkontribusi dalam penyusunan laporan kegiatan bersama seluruh anggota kelompok.',
-      'Membantu membuat materi presentasi (PPT).',
-      'Membuat desain poster edukasi anti korupsi bersama anggota kelompok.',
-      'Berpartisipasi dalam pembuatan konten feed & story Instagram sebagai media penyuluhan.'
+      'Contributed to writing the activity report with all group members.',
+      'Helped create presentation slides (PPT).',
+      'Designed anti-corruption educational posters with the team.',
+      'Created Instagram feed posts and stories as digital outreach content.'
     ],
     stack: 'Canva · Instagram · Microsoft Word',
-    impact: 'Menghasilkan kampanye edukasi anti korupsi digital melalui akun Instagram @korupsi.zero dan berhasil meraih Nominasi Kelompok Ter-Kreatif.',
+    impact: 'Launched a digital anti-corruption campaign on Instagram (@korupsi.zero) and earned a nomination for Most Creative Group.',
     gallery: [
-      { src: 'assets/antikorupsi-ig1.webp', caption: 'Profil Akun Edukasi @korupsi.zero di Instagram' },
-      { src: 'assets/antikorupsi-ig2.webp', caption: 'Koleksi Konten Edukasi & Studi Kasus Korupsi' },
-      { src: 'assets/antikorupsi-poster.webp', caption: 'Poster Kampanye: Korupsi Adalah Pengkhianat' }
+      { src: 'assets/antikorupsi-ig1.webp', caption: 'Educational Instagram Account @korupsi.zero' },
+      { src: 'assets/antikorupsi-ig2.webp', caption: 'Educational Posts & Corruption Case Studies' },
+      { src: 'assets/antikorupsi-poster.webp', caption: 'Campaign Poster: Corruption is Betrayal' }
     ]
   },
   aiprompt: {
     title: 'AI Prompting Research',
     type: 'GENERATIVE AI · EMPIRICAL TESTING',
     image: 'assets/ai-prompting.webp',
-    summary: 'Penggunaan Generative AI dalam pembelajaran pemrograman semakin meningkat, namun kualitas kode yang dihasilkan sangat bergantung pada cara pengguna menyusun prompt. Penelitian ini menguji pengaruh variasi teknik prompting terhadap akurasi kode.',
-    role: 'Research & Documentation — bertanggung jawab dalam penyusunan dokumen penelitian dan pengujian prompt.',
+    summary: 'Using Generative AI to learn programming is becoming common, but code quality depends heavily on how prompts are written. This research tested how different prompting techniques affect Python code accuracy.',
+    role: 'Research & Documentation — responsible for writing the research document and running prompt tests.',
     tasks: [
-      'Menyusun dokumen penelitian bersama kelompok.',
-      'Melakukan pengujian menggunakan beberapa jenis teknik prompt (termasuk Contextual Prompt) pada Generative AI.',
-      'Mengamati, menjalankan, dan membandingkan hasil kode Python berdasarkan prompt yang diberikan.',
-      'Mendokumentasikan hasil pengujian, tingkat keberhasilan, serta waktu eksekusi untuk analisis.'
+      'Compiled the research paper together with group members.',
+      'Tested several prompt techniques (including Contextual Prompting) on Generative AI.',
+      'Ran, observed, and compared the generated Python code outputs.',
+      'Documented test results, success rates, and execution time for analysis.'
     ],
     stack: 'ChatGPT · Python · Microsoft Word',
-    impact: 'Memperoleh pemahaman empiris mengenai pengaruh struktur dan konteks prompt terhadap kualitas serta reliabilitas kode yang dihasilkan oleh Generative AI.'
+    impact: 'Gained clear data on how prompt structure and context improve the quality and reliability of Python code generated by AI.'
   }
 };
 
 /* =========================================================
-   1. SKELETON SHIMMER IMAGE LOADER
+1. SKELETON SHIMMER IMAGE LOADER
    ========================================================= */
 function initSkeletonLoaders(root = document) {
   root.querySelectorAll('.skeleton-wrap').forEach(wrap => {
@@ -219,21 +217,20 @@ function initSkeletonLoaders(root = document) {
 }
 
 /* =========================================================
-   2. LENIS SMOOTH SCROLL + GSAP + SCROLLTRIGGER
+2. LENIS SMOOTH SCROLL + GSAP + SCROLLTRIGGER
    ========================================================= */
 let lenisInstance = null;
 
 function initSmoothScrollAndGSAP() {
-  // Ganti bagian inisialisasi Lenis di fungsi initSmoothScrollAndGSAP()
   if (typeof Lenis !== 'undefined') {
-  lenisInstance = new Lenis({
-    duration: 1.15,
-    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-    smoothWheel: true,
-    syncTouch: false, // Penting: biarkan HP menggunakan scroll sentuh bawaan yang mulus
-    wheelMultiplier: 1,
-    prevent: (node) => node.closest('#projectModal') !== null // Jangan bajak scroll di dalam modal
-  });
+    lenisInstance = new Lenis({
+      duration: 1.15,
+      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      smoothWheel: true,
+      syncTouch: false,
+      wheelMultiplier: 1,
+      prevent: (node) => node.closest('#projectModal') !== null
+    });
 
     if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
       lenisInstance.on('scroll', ScrollTrigger.update);
@@ -249,7 +246,7 @@ function initSmoothScrollAndGSAP() {
       requestAnimationFrame(raf);
     }
 
-    // Smooth anchor links via Lenis
+    // Smooth anchor links via Lenis (including Back to Top)
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       anchor.addEventListener('click', (e) => {
         const targetId = anchor.getAttribute('href');
@@ -264,10 +261,14 @@ function initSmoothScrollAndGSAP() {
     });
   }
 
-  // Topbar scroll shadow
+  // Topbar scroll shadow & Floating Back to Top visibility
   const topbar = document.querySelector('.topbar');
+  const floatingTopBtn = document.querySelector('.floating-top-btn');
   window.addEventListener('scroll', () => {
     if (topbar) topbar.classList.toggle('scrolled', window.scrollY > 24);
+    if (floatingTopBtn) {
+      floatingTopBtn.style.opacity = window.scrollY > 220 ? '1' : '0.75';
+    }
   }, { passive: true });
 
   if (typeof gsap === 'undefined') return;
@@ -341,7 +342,7 @@ function initSmoothScrollAndGSAP() {
 }
 
 /* =========================================================
-   3. VANTA.JS ORGANIC BACKGROUNDS
+3. VANTA.JS ORGANIC BACKGROUNDS
    ========================================================= */
 function initVantaBackgrounds() {
   if (typeof VANTA === 'undefined' || typeof THREE === 'undefined') return;
@@ -399,11 +400,11 @@ function initVantaBackgrounds() {
 }
 
 /* =========================================================
-   4. ROUGH NOTATION (Hand-Drawn Highlights & Underlines)
+4. ROUGH NOTATION (Hand-Drawn Highlights & Underlines)
    ========================================================= */
 function initRoughNotation() {
   if (typeof RoughNotation === 'undefined') return;
-  const { annotate, annotationGroup } = RoughNotation;
+  const { annotate } = RoughNotation;
 
   const annotations = [];
   const targets = [
@@ -429,7 +430,6 @@ function initRoughNotation() {
     annotations.push({ el, ann, shown: false });
   });
 
-  // Trigger annotations cleanly as elements enter viewport
   const io = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
@@ -446,12 +446,11 @@ function initRoughNotation() {
 }
 
 /* =========================================================
-   5. LOTTIE VECTOR MICRO-ANIMATIONS (Embedded JSON)
+5. LOTTIE VECTOR MICRO-ANIMATIONS (Embedded JSON)
    ========================================================= */
 function initLottieAnimations() {
   if (typeof lottie === 'undefined') return;
 
-  // Embedded Sparkle Star Lottie JSON
   const sparkleAnimationData = {
     v: "5.7.4",
     fr: 30,
@@ -518,7 +517,6 @@ function initLottieAnimations() {
     ]
   };
 
-  // Embedded Scroll Mouse/Chevron Lottie JSON
   const scrollAnimationData = {
     v: "5.7.4",
     fr: 30,
@@ -611,10 +609,9 @@ function initLottieAnimations() {
 }
 
 /* =========================================================
-   6. MOTION (FRAMER MOTION DOM) & MICRO-INTERACTIONS
+6. MOTION (FRAMER MOTION DOM) & MICRO-INTERACTIONS
    ========================================================= */
 function initMotionAndMicroInteractions() {
-  // 3D Card Tilt & Radial Spotlight Glare on Project, Skill & Cert Cards
   const tiltCards = document.querySelectorAll('.project-card, .hover-tilt');
   tiltCards.forEach(card => {
     card.addEventListener('mousemove', (e) => {
@@ -636,7 +633,6 @@ function initMotionAndMicroInteractions() {
     });
   });
 
-  // Magnetic Button Micro-Interaction
   document.querySelectorAll('.magnetic-btn').forEach(btn => {
     btn.addEventListener('mousemove', (e) => {
       const rect = btn.getBoundingClientRect();
@@ -649,7 +645,6 @@ function initMotionAndMicroInteractions() {
     });
   });
 
-  // Copy Email Micro-interaction
   const copyBtn = document.getElementById('copyEmailBtn');
   if (copyBtn) {
     copyBtn.addEventListener('click', async () => {
@@ -668,16 +663,14 @@ function initMotionAndMicroInteractions() {
     });
   }
 
-  // Motion One (Framer Motion DOM) Spring Press & Hover Micro-interactions
   const bindMotion = () => {
     if (!window.MotionLib) return;
     const { animate, hover, press } = window.MotionLib;
 
-    // Hapus '.project-open' dari daftar ini:
     press('.button-dark, .filter, .copy-email-btn', (el) => {
-  animate(el, { scale: 0.97 }, { duration: 0.12 });
-  return () => animate(el, { scale: 1 }, { duration: 0.25 });
-});
+      animate(el, { scale: 0.97 }, { duration: 0.12 });
+      return () => animate(el, { scale: 1 }, { duration: 0.25 });
+    });
 
     hover('#heroSticker', (el) => {
       animate(el, { rotate: -2, scale: 1.06 }, { duration: 0.25 });
@@ -690,7 +683,7 @@ function initMotionAndMicroInteractions() {
 }
 
 /* =========================================================
-   7. MODAL & PROJECT FILTERING
+7. MODAL & PROJECT FILTERING
    ========================================================= */
 const modal = document.getElementById('projectModal');
 const modalContent = document.getElementById('modalContent');
@@ -702,7 +695,7 @@ document.querySelectorAll('.project-open').forEach(btn => {
     if (!d) return;
 
     const galleryHtml = d.gallery && d.gallery.length
-      ? `<h3>Documentation & Screens</h3>
+      ? `<h3>Project Screens & Documentation</h3>
          <div class="modal-gallery">
            ${d.gallery.map(item => `
              <figure>
@@ -726,9 +719,9 @@ document.querySelectorAll('.project-open').forEach(btn => {
       <ul>${d.tasks.map(x => `<li>${x}</li>`).join('')}</ul>
       <h3>Tech Stack / Skills</h3>
       <p class="modal-stack">${d.stack}</p>
-      <h3>Impact</h3>
+      <h3>Result</h3>
       <p>${d.impact}</p>
-      ${d.note ? `<p><em>Catatan: ${d.note}</em></p>` : ''}
+      ${d.note ? `<p><em>Note: ${d.note}</em></p>` : ''}
       ${galleryHtml}
     `;
     initSkeletonLoaders(modalContent);
@@ -751,7 +744,7 @@ document.querySelector('.modal-close').addEventListener('click', closeProjectMod
 modal.addEventListener('click', e => { if (e.target === modal) closeProjectModal(); });
 modal.addEventListener('close', () => { if (lenisInstance) lenisInstance.start(); });
 
-// Project Category Filters with Motion animation
+// Project Category Filters
 document.querySelectorAll('.filter').forEach(btn => {
   btn.addEventListener('click', () => {
     document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
@@ -769,25 +762,29 @@ document.querySelectorAll('.filter').forEach(btn => {
       window.MotionLib.animate(
         visibleCards,
         { opacity: [0, 1], y: [16, 0] },
-        { duration: 0.38, delay: window.MotionLib.stagger(0.05) }
+        { duration: 0.35, delay: window.MotionLib.stagger(0.05) }
       );
     }
   });
 });
 
 // Mobile Navigation Toggle
-const toggle = document.querySelector('.menu-toggle');
-const nav = document.querySelector('.nav-links');
-toggle.addEventListener('click', () => {
-  const open = nav.classList.toggle('open');
-  toggle.setAttribute('aria-expanded', open);
-});
-nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-  nav.classList.remove('open');
-  toggle.setAttribute('aria-expanded', 'false');
-}));
+const menuToggle = document.querySelector('.menu-toggle');
+const navLinks = document.querySelector('.nav-links');
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+  });
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+}
 
-// Initialize all visual & animation modules on DOM ready
+// Initialize Everything on DOM Ready
 document.addEventListener('DOMContentLoaded', () => {
   initSkeletonLoaders();
   initSmoothScrollAndGSAP();
