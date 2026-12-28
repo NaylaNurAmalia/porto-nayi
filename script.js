@@ -196,7 +196,7 @@ function initSmoothScrollAndGSAP() {
           const targetEl = document.querySelector(targetId);
           if (targetEl) {
             e.preventDefault();
-            lenisInstance.scrollTo(targetEl, { offset: -80 });
+            lenisInstance.scrollTo(targetEl, { offset: -82 });
           }
         }
       });
