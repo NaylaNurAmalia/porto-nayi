@@ -914,22 +914,23 @@ h1 em, h2 em {
 }
 
 /* =========================================================
-9. PROJECTS & CARD HOVER EFFECTS (HORIZONTAL CAROUSEL)
+9. PROJECTS — 1-SCREEN LAYOUT & AUTO-PLAY CAROUSEL
    ========================================================= */
 .work {
-  padding-top: 56px;
-  padding-bottom: 100px;
+  padding-top: 36px;
+  padding-bottom: 60px;
 }
 
 .work-heading {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
-  margin: 42px 0;
+  margin: 18px 0 22px;
 }
 
 .work-heading h2 {
   margin: 0;
+  font-size: clamp(36px, 4vw, 52px);
 }
 
 .work-heading > p {
@@ -940,10 +941,19 @@ h1 em, h2 em {
   margin: 0 3% 8px 0;
 }
 
+.work-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
 .filters {
   display: flex;
   gap: 9px;
-  margin-bottom: 32px;
+  margin-bottom: 0;
   flex-wrap: wrap;
 }
 
@@ -974,6 +984,37 @@ h1 em, h2 em {
 
 .filter.active span, .filter:hover span {
   color: #d6dfbd;
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.carousel-btn {
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(8px);
+  color: var(--ink);
+  border-radius: 30px;
+  padding: 8px 14px;
+  font: 500 10px var(--mono);
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+
+.carousel-btn:hover {
+  background: var(--green-dark);
+  color: var(--paper);
+  border-color: var(--green-dark);
+}
+
+.carousel-pause.is-paused {
+  background: var(--red);
+  color: #fff;
+  border-color: var(--red);
 }
 
 .project-grid {
@@ -1057,7 +1098,7 @@ h1 em, h2 em {
 }
 
 .project-image {
-  height: 268px;
+  height: 215px;
   position: relative;
   overflow: hidden;
   border-radius: 12px;
@@ -1065,7 +1106,7 @@ h1 em, h2 em {
 }
 
 .image-tall {
-  height: 268px;
+  height: 215px;
 }
 
 .project-image img {
@@ -1168,7 +1209,7 @@ h1 em, h2 em {
 }
 
 .project-footnote {
-  margin-top: 40px;
+  margin-top: 24px;
   color: var(--muted);
   font-size: 9px;
   letter-spacing: 0;
@@ -1388,6 +1429,36 @@ h1 em, h2 em {
   padding-top: 12px;
 }
 
+/* Certificate Preview Frame & Link */
+.cert-preview {
+  width: 100%;
+  height: 175px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #fff;
+  margin-bottom: 14px;
+}
+
+.cert-preview iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  pointer-events: none;
+}
+
+.cert-view-link {
+  color: var(--red);
+  text-decoration: none;
+  font-weight: 700;
+  transition: opacity 0.2s ease;
+}
+
+.cert-view-link:hover {
+  opacity: 0.75;
+  text-decoration: underline;
+}
+
 /* =========================================================
 11. UNIFIED FINAL CONTACT & FOOTER SECTION
    ========================================================= */
@@ -1543,20 +1614,6 @@ h1 em, h2 em {
   width: 17px;
   height: 17px;
   fill: currentColor;
-}
-
-.contact-panel-footer {
-  margin-top: 22px;
-  padding-top: 18px;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  font: 9.5px var(--mono);
-  letter-spacing: 0.08em;
-  color: rgba(245, 242, 233, 0.72);
 }
 
 .floating-top-btn {
@@ -1749,36 +1806,6 @@ h1 em, h2 em {
   display: none;
 }
 
-/* Certificate Preview Frame & Link */
-.cert-preview {
-  width: 100%;
-  height: 175px;
-  border-radius: 10px;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  background: #fff;
-  margin-bottom: 14px;
-}
-
-.cert-preview iframe {
-  width: 100%;
-  height: 100%;
-  border: 0;
-  pointer-events: none;
-}
-
-.cert-view-link {
-  color: var(--red);
-  text-decoration: none;
-  font-weight: 700;
-  transition: opacity 0.2s ease;
-}
-
-.cert-view-link:hover {
-  opacity: 0.75;
-  text-decoration: underline;
-}
-
 /* =========================================================
 13. RESPONSIVE MEDIA QUERIES
    ========================================================= */
@@ -1818,7 +1845,7 @@ h1 em, h2 em {
     grid-template-columns: 1fr;
   }
   .project-image, .image-tall {
-    height: 235px;
+    height: 205px;
   }
   .experience {
     padding-left: 7%;

@@ -181,10 +181,19 @@
         <div><h2>Projects &<br><em id="rn-experiments">works.</em></h2></div>
         <p>A collection of 6 academic projects — including web & UI/UX design, game design, IoT systems, and research. Click any card to see details and screenshots.</p>
       </div>
-      <div class="filters gs-reveal" role="group" aria-label="Project filters">
-        <button class="filter active magnetic-btn" data-filter="all">All work <span>06</span></button>
-        <button class="filter magnetic-btn" data-filter="web">Web & UI/UX <span>05</span></button>
-        <button class="filter magnetic-btn" data-filter="iot">IoT & Systems <span>01</span></button>
+
+      <div class="work-toolbar gs-reveal">
+        <div class="filters" role="group" aria-label="Project filters">
+          <button class="filter active magnetic-btn" data-filter="all">All work <span>06</span></button>
+          <button class="filter magnetic-btn" data-filter="web">Web & UI/UX <span>05</span></button>
+          <button class="filter magnetic-btn" data-filter="iot">IoT & Systems <span>01</span></button>
+        </div>
+
+        <div class="carousel-controls" aria-label="Project carousel controls">
+          <button type="button" class="carousel-btn" id="projPrev" aria-label="Previous project">←</button>
+          <button type="button" class="carousel-btn carousel-pause" id="projPause">PAUSE</button>
+          <button type="button" class="carousel-btn" id="projNext" aria-label="Next project">→</button>
+        </div>
       </div>
 
       <div class="project-grid" id="projectGrid">
@@ -208,7 +217,7 @@
           </button>
         </article>
 
-        <!-- 02 (Updated cover: parmafood-report.webp) -->
+        <!-- 02 -->
         <article class="project-card gs-reveal" data-category="web" data-project="parmafood">
           <button class="project-open" aria-label="Details of ParmaFood Web Application">
             <div class="project-image skeleton-wrap">
@@ -228,7 +237,7 @@
           </button>
         </article>
 
-        <!-- 03 (Updated cover: suarakita-login.webp) -->
+        <!-- 03 -->
         <article class="project-card gs-reveal" data-category="web" data-project="suarakita">
           <button class="project-open" aria-label="Details of SuaraKita UP!">
             <div class="project-image skeleton-wrap">
@@ -288,7 +297,7 @@
           </button>
         </article>
 
-        <!-- 06 (Updated cover: Wearable Monitoring HR&SpO2.webp) -->
+        <!-- 06 -->
         <article class="project-card gs-reveal" data-category="iot" data-project="wearable">
           <button class="project-open" aria-label="Details of Wearable IoT Health Monitoring">
             <div class="project-image skeleton-wrap">
@@ -370,7 +379,7 @@
         <p>Completed training certificates in AI and data processing.</p>
       </div>
       <div class="cert-grid">
-        <!-- Certificate 1 (Swapped to materi3.pdf) -->
+        <!-- Certificate 1 -->
         <article class="cert-card glass-panel hover-tilt gs-reveal">
           <div>
             <div class="cert-preview">
@@ -385,7 +394,7 @@
           </div>
         </article>
 
-        <!-- Certificate 2 (materi1.pdf) -->
+        <!-- Certificate 2 -->
         <article class="cert-card glass-panel hover-tilt gs-reveal">
           <div>
             <div class="cert-preview">
@@ -400,7 +409,7 @@
           </div>
         </article>
 
-        <!-- Certificate 3 (Swapped to Completion Certificate _ SkillsBuild.pdf) -->
+        <!-- Certificate 3 -->
         <article class="cert-card glass-panel hover-tilt gs-reveal">
           <div>
             <div class="cert-preview">
@@ -463,7 +472,7 @@
     </footer>
   </main>
 
-  <!-- Floating Back to Top Icon Button (Always accessible at bottom-right) -->
+  <!-- Floating Back to Top Icon Button -->
   <a href="#home" class="floating-top-btn" aria-label="Back to top" title="Back to top">
     <svg viewBox="0 0 24 24" aria-hidden="true">
       <polyline points="18 15 12 9 6 15"></polyline>

@@ -188,7 +188,6 @@ function initSmoothScrollAndGSAP() {
       requestAnimationFrame(raf);
     }
 
-    // Smooth anchor links via Lenis (including Back to Top)
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       anchor.addEventListener('click', (e) => {
         const targetId = anchor.getAttribute('href');
@@ -203,7 +202,6 @@ function initSmoothScrollAndGSAP() {
     });
   }
 
-  // Topbar scroll shadow & Floating Back to Top visibility
   const topbar = document.querySelector('.topbar');
   const floatingTopBtn = document.querySelector('.floating-top-btn');
   window.addEventListener('scroll', () => {
@@ -218,7 +216,6 @@ function initSmoothScrollAndGSAP() {
     gsap.registerPlugin(ScrollTrigger);
   }
 
-  // Hero entrance timeline
   const heroTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
   heroTl
     .from('.hero-anim', {
@@ -235,11 +232,9 @@ function initSmoothScrollAndGSAP() {
       ease: 'back.out(1.7)'
     }, '-=0.45');
 
-  // Continuous subtle orbit rotation
   gsap.to('.orbit-one', { rotation: 360, duration: 48, repeat: -1, ease: 'none' });
   gsap.to('.orbit-two', { rotation: -360, duration: 64, repeat: -1, ease: 'none' });
 
-  // Scroll Progress Bar
   if (typeof ScrollTrigger !== 'undefined') {
     gsap.to('#scrollProgress', {
       scaleX: 1,
@@ -252,7 +247,6 @@ function initSmoothScrollAndGSAP() {
       }
     });
 
-    // Kicker line draw animation
     gsap.utils.toArray('.kicker-line').forEach(line => {
       gsap.from(line, {
         scaleX: 0,
@@ -266,7 +260,6 @@ function initSmoothScrollAndGSAP() {
       });
     });
 
-    // General scroll reveal elements
     gsap.utils.toArray('.gs-reveal').forEach((el) => {
       gsap.from(el, {
         y: 30,
@@ -609,7 +602,7 @@ function initMotionAndMicroInteractions() {
     if (!window.MotionLib) return;
     const { animate, hover, press } = window.MotionLib;
 
-    press('.button-dark, .filter, .copy-email-btn', (el) => {
+    press('.button-dark, .filter, .copy-email-btn, .carousel-btn', (el) => {
       animate(el, { scale: 0.97 }, { duration: 0.12 });
       return () => animate(el, { scale: 1 }, { duration: 0.25 });
     });
@@ -738,6 +731,83 @@ if (menuToggle && navLinks) {
   });
 }
 
+/* =========================================================
+8. AUTO-PLAY PROJECT CAROUSEL
+   ========================================================= */
+function initProjectCarousel() {
+  const grid = document.getElementById('projectGrid');
+  const prevBtn = document.getElementById('projPrev');
+  const nextBtn = document.getElementById('projNext');
+  const pauseBtn = document.getElementById('projPause');
+
+  if (!grid || !prevBtn || !nextBtn || !pauseBtn) return;
+
+  let isPaused = false;
+  let isHovering = false;
+  let autoSlideTimer;
+
+  function getScrollStep() {
+    const firstVisible = grid.querySelector('.project-card:not([hidden])');
+    if (!firstVisible) return 380;
+    return firstVisible.offsetWidth + 24;
+  }
+
+  function slideNext() {
+    const maxScroll = grid.scrollWidth - grid.clientWidth;
+    if (maxScroll <= 5) return;
+    if (grid.scrollLeft >= maxScroll - 10) {
+      grid.scrollTo({ left: 0, behavior: 'smooth' });
+    } else {
+      grid.scrollBy({ left: getScrollStep(), behavior: 'smooth' });
+    }
+  }
+
+  function slidePrev() {
+    const maxScroll = grid.scrollWidth - grid.clientWidth;
+    if (maxScroll <= 5) return;
+    if (grid.scrollLeft <= 10) {
+      grid.scrollTo({ left: maxScroll, behavior: 'smooth' });
+    } else {
+      grid.scrollBy({ left: -getScrollStep(), behavior: 'smooth' });
+    }
+  }
+
+  function startAutoSlide() {
+    if (autoSlideTimer) clearInterval(autoSlideTimer);
+    autoSlideTimer = setInterval(() => {
+      if (!isPaused && !isHovering) slideNext();
+    }, 4500);
+  }
+
+  nextBtn.addEventListener('click', () => {
+    slideNext();
+    startAutoSlide();
+  });
+
+  prevBtn.addEventListener('click', () => {
+    slidePrev();
+    startAutoSlide();
+  });
+
+  pauseBtn.addEventListener('click', () => {
+    isPaused = !isPaused;
+    pauseBtn.textContent = isPaused ? 'PLAY' : 'PAUSE';
+    pauseBtn.classList.toggle('is-paused', isPaused);
+  });
+
+  grid.addEventListener('mouseenter', () => { isHovering = true; });
+  grid.addEventListener('mouseleave', () => { isHovering = false; });
+
+  document.querySelectorAll('.filter').forEach(btn => {
+    btn.addEventListener('click', () => {
+      grid.scrollTo({ left: 0, behavior: 'smooth' });
+      startAutoSlide();
+    });
+  });
+
+  startAutoSlide();
+}
+
 // Initialize Everything on DOM Ready
 document.addEventListener('DOMContentLoaded', () => {
   initSkeletonLoaders();
@@ -746,4 +816,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initRoughNotation();
   initLottieAnimations();
   initMotionAndMicroInteractions();
+  initProjectCarousel();
 });
