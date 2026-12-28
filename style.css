@@ -2090,3 +2090,25 @@ body::-webkit-scrollbar {
     display: none;
   }
 }
+
+/* =========================================================
+   RESPONSIVE HP: KARTU PROYEK JADI 1 KOLOM PENUH
+   ========================================================= */
+@media (max-width: 768px) {
+  .project-grid {
+    flex-direction: column !important;
+    gap: 20px !important;
+  }
+
+  .project-card {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .project-image {
+    aspect-ratio: 16 / 10;
+    height: auto;
+  }
+}
