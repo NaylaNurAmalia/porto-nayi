@@ -818,3 +818,62 @@ document.addEventListener('DOMContentLoaded', () => {
   initMotionAndMicroInteractions();
   initProjectCarousel();
 });
+
+/* =========================================================
+   CUSTOM SCROLL INDICATOR: N A Y L A
+   ========================================================= */
+function initNameScrollIndicator() {
+  const indicator = document.querySelector('.name-scroll-indicator');
+  const aboutSection = document.getElementById('about');
+  const letters = document.querySelectorAll('.nsi-letter');
+  if (!indicator || !letters.length) return;
+
+  // 1. Atur kapan indikator muncul (mulai dari section About)
+  function toggleVisibility() {
+    if (!aboutSection) return;
+    const aboutTop = aboutSection.offsetTop - 220; // muncul sedikit sebelum mentok About
+    if (window.scrollY >= aboutTop) {
+      indicator.classList.add('is-visible');
+    } else {
+      indicator.classList.remove('is-visible');
+    }
+  }
+
+  window.addEventListener('scroll', toggleVisibility, { passive: true });
+  toggleVisibility(); // cek langsung saat halaman baru dimuat
+
+  // 2. Deteksi section aktif untuk huruf N A Y L A
+  const sections = Array.from(letters)
+    .map(el => document.getElementById(el.dataset.target))
+    .filter(Boolean);
+
+  function setActive(id) {
+    letters.forEach(letter => {
+      const isMatch = letter.dataset.target === id;
+      letter.classList.toggle('is-active', isMatch);
+      if (isMatch && letter.dataset.color) {
+        letter.style.setProperty('--active-color', letter.dataset.color);
+      }
+    });
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        setActive(entry.target.id);
+      }
+    });
+  }, {
+    rootMargin: '-35% 0px -35% 0px',
+    threshold: 0
+  });
+
+  sections.forEach(sec => observer.observe(sec));
+  if (sections[0]) setActive(sections[0].id);
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initNameScrollIndicator);
+} else {
+  initNameScrollIndicator();
+};
