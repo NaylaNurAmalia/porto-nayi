@@ -1952,6 +1952,26 @@ h1 em, h2 em {
   }
   .modal-content {
     padding: 28px 20px;
+  }
+  .timeline {
+    grid-auto-flow: row;
+    gap: 20px;
+  }
+  .timeline::before {
+    display: none;
+  }
+  .timeline article:nth-child(odd),
+  .timeline article:nth-child(even) {
+    margin: 0;
+    padding: 0 0 0 18px;
+    border-left: 2px solid var(--red);
+    align-self: stretch;
+  }
+  .timeline article:nth-child(odd)::before,
+  .timeline article:nth-child(even)::before {
+    top: 4px;
+    bottom: auto;
+    left: -6.5px;
   }  
 }
 
