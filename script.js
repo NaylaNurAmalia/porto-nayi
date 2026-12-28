@@ -13,6 +13,9 @@ const projectDetails = {
     ],
     stack: 'HTML · CSS · JavaScript · GitHub · Visual Studio Code · AI Tools',
     impact: 'Delivered a promotional website for Nichanissa Makeup to showcase her portfolio, service list, and contact details, along with a Smart Suitcase prototype.',
+    links: [
+      { label: 'Documentation PDF ↗', url: 'assets/UAS - Berpikir Desain - Kelompok Swiss.pdf' }
+    ],
     gallery: [
       { src: 'assets/mua-about.webp', caption: 'About Page — Nichanissa Makeup' },
       { src: 'assets/mua-services.webp', caption: 'Services Page (Wedding, Engagement, Graduation, Event)' },
@@ -34,6 +37,9 @@ const projectDetails = {
     ],
     stack: 'Figma · Microsoft Word · HTML · CSS · JavaScript · Visual Studio Code · DBeaver · PostgreSQL',
     impact: 'Produced a complete UI/UX design (for buyers and sellers) and system documentation as a guide for developing a digital campus food ordering app.',
+    links: [
+      { label: 'Documentation (Google Drive) ↗', url: 'https://drive.google.com/drive/folders/1KBAWJEe2dV9o9nltvxXCnu2phjcS1vjh?usp=drive_link' }
+    ],
     gallery: [
       { src: 'assets/parmafood-login.webp', caption: 'Buyer & Seller Login Page' },
       { src: 'assets/parmafood-buyer-home.webp', caption: 'Buyer Home & Pick-up Location' },
@@ -81,6 +87,9 @@ const projectDetails = {
     stack: 'Microsoft Word · Canva · Draw.io',
     impact: 'Produced a redesign concept for the Jiwa+ app using the Prototype model, featuring a 3-minute auto-cancel system, QR Code order validation, and dynamic ratings.',
     note: 'This design is an academic solution proposal using the Prototype model.',
+    links: [
+      { label: 'Documentation PDF ↗', url: 'assets/jiwa-docs.pdf' }
+    ],
     gallery: [
       { src: 'assets/jiwa-screens.webp', caption: 'Mockups of Order Status, Notifications, QR Pickup, Rating & Barcode' },
       { src: 'assets/jiwajiwa-flow.webp', caption: 'Activity Diagram — 3-Minute Auto Cancel Feature' }
@@ -100,6 +109,9 @@ const projectDetails = {
     ],
     stack: 'Canva · Microsoft Word · ChatGPT (Background Asset Generator)',
     impact: 'Created a casual endless runner adventure game concept and GDD following a courier (Ucup) traveling across 3 chapters from a village to a big city.',
+    links: [
+      { label: 'Documentation PDF ↗', url: 'assets/Kelompok Subway Surf - Konsep Game.pdf' }
+    ],
     gallery: [
       { src: 'assets/journey-village.webp', caption: 'Chapter 1: Village — Gameplay & Power-Ups' },
       { src: 'assets/journey-town.webp', caption: 'Chapter 2: Small Town — Obstacle Variations' },
@@ -120,6 +132,9 @@ const projectDetails = {
     ],
     stack: 'ESP32 (Concept) · MAX30102 (Concept) · MQTT · Canva · ChatGPT',
     impact: 'Produced a Smart Healthcare IoT wearable concept for real-time Heart Rate and SpO₂ monitoring with measurement reminders and early warning alerts.',
+    links: [
+      { label: 'Documentation PDF ↗', url: 'assets/WEARABLE MONITORING DETAK JANTUNG DAN SATURASI OKSIGEN UNTUK LANSIA.pdf' }
+    ],
     gallery: [
       { src: 'assets/wearable-doc.webp', caption: 'Project Goals, Use Case & Functional Requirements Document' }
     ]
@@ -127,7 +142,7 @@ const projectDetails = {
   temperature: {
     title: 'Temperature & Humidity Monitoring — Raspberry Pi',
     type: 'IOT · HARDWARE & MQTT IMPLEMENTATION',
-    image: 'assets/temp-mqtt.webp',
+    image: 'assets/temperature.webp',
     summary: 'Computer laboratories need real-time room temperature and humidity monitoring to keep the environment stable and protect electronic devices.',
     role: 'IoT System Designer — contributed to designing and building the IoT monitoring system.',
     tasks: [
@@ -656,6 +671,17 @@ document.querySelectorAll('.project-open').forEach(btn => {
     const d = projectDetails[card.dataset.project];
     if (!d) return;
 
+    const linksHtml = d.links && d.links.length
+      ? `<h3>Documentation & Links</h3>
+         <div class="modal-links">
+           ${d.links.map(link => `
+             <a href="${link.url}" target="_blank" rel="noopener noreferrer" class="modal-link-btn">
+               ${link.label}
+             </a>
+           `).join('')}
+         </div>`
+      : '';
+
     const galleryHtml = d.gallery && d.gallery.length
       ? `<h3>Project Screens & Documentation</h3>
          <div class="modal-gallery">
@@ -684,6 +710,7 @@ document.querySelectorAll('.project-open').forEach(btn => {
       <h3>Result</h3>
       <p>${d.impact}</p>
       ${d.note ? `<p><em>Note: ${d.note}</em></p>` : ''}
+      ${linksHtml}
       ${galleryHtml}
     `;
     initSkeletonLoaders(modalContent);
