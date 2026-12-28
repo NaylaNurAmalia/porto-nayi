@@ -144,48 +144,10 @@ const projectDetails = {
       { src: 'assets/temp-nodered.webp', caption: 'Node-RED Chart & Gauge Monitoring Dashboard' }
     ]
   },
-  deepin: {
-    title: 'Linux Deepin OS Exploration',
-    type: 'OPERATING SYSTEMS · EXPLORATION',
-    image: 'assets/deepin-cover.webp',
-    summary: 'Each Linux distribution has its own features, desktop interface, and user experience. Direct hands-on exploration was needed to understand the desktop environment and tools offered by Linux Deepin.',
-    role: 'System Explorer & Presentation Contributor — explored the Deepin operating system with the team and prepared presentation slides.',
-    tasks: [
-      'Installed and explored the Linux Deepin operating system with group members.',
-      'Observed the Deepin Desktop Environment (DDE), built-in apps, and user experience.',
-      'Learned the key characteristics of Deepin and compared it with other Linux distros.',
-      'Compiled exploration findings into a PowerPoint presentation.'
-    ],
-    stack: 'Deepin Linux · Virtual Machine · PowerPoint',
-    impact: 'Gained practical understanding of the desktop environment, interface design, and system features of Linux Deepin.',
-    gallery: [
-      { src: 'assets/deepin-slide.webp', caption: 'Computer Architecture Project Slide — Linux Deepin' }
-    ]
-  },
-  antikorupsi: {
-    title: 'Anti-Corruption Campaign on Instagram',
-    type: 'DIGITAL CAMPAIGN · SOCIAL EDUCATION',
-    image: 'assets/antikorupsi-cover.webp',
-    summary: 'Misusing public facilities, such as turning public roads into illegal parking spaces, disrupts public rights and comfort. Public education is needed to raise awareness about honesty and preventing corruption.',
-    role: 'Team Member — contributed to writing the report, making presentation slides, designing posters, and publishing educational content on Instagram (@korupsi.zero).',
-    tasks: [
-      'Contributed to writing the activity report with all group members.',
-      'Helped create presentation slides (PPT).',
-      'Designed anti-corruption educational posters with the team.',
-      'Created Instagram feed posts and stories as digital outreach content.'
-    ],
-    stack: 'Canva · Instagram · Microsoft Word',
-    impact: 'Launched a digital anti-corruption campaign on Instagram (@korupsi.zero) and earned a nomination for Most Creative Group.',
-    gallery: [
-      { src: 'assets/antikorupsi-ig1.webp', caption: 'Educational Instagram Account @korupsi.zero' },
-      { src: 'assets/antikorupsi-ig2.webp', caption: 'Educational Posts & Corruption Case Studies' },
-      { src: 'assets/antikorupsi-poster.webp', caption: 'Campaign Poster: Corruption is Betrayal' }
-    ]
-  },
   aiprompt: {
     title: 'AI Prompting Research',
     type: 'GENERATIVE AI · EMPIRICAL TESTING',
-    image: 'assets/ai-prompting.webp',
+    image: 'assets/cov_metopen.webp',
     summary: 'Using Generative AI to learn programming is becoming common, but code quality depends heavily on how prompts are written. This research tested how different prompting techniques affect Python code accuracy.',
     role: 'Research & Documentation — responsible for writing the research document and running prompt tests.',
     tasks: [
